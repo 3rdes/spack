@@ -5,5 +5,5 @@ sphinx-copybutton==0.5.2
 sphinx-last-updated-by-git==0.3.8
 sphinx-sitemap==2.9.0
 furo==2025.12.19
-docutils==0.22.4
+docutils==0.23.1
 pygments==2.19.2
